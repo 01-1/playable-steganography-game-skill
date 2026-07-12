@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# per-round sealed answers
+reveal-round*.json
